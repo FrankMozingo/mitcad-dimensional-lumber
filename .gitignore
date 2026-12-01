@@ -2,3 +2,5 @@
 .mitcad/cache/
 .mitcad/local/
 .*.tmp
+
+/us-dimensional-lumber-*.zip
