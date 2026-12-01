@@ -4,7 +4,7 @@
   "id": "us-dimensional-lumber",
   "name": "US Dimensional Lumber",
   "description": "US nominal lumber with actual dressed dimensions; editable cut lengths.",
-  "library_version": "1.0.0",
+  "library_version": "1.1.0",
   "license": "MIT",
   "units": "mm",
   "categories": [
@@ -30,7 +30,246 @@
         "2x4"
       ],
       "license": "MIT",
-      "designation": "Lumber {Thickness}x{Width} L={L}"
+      "designation": "Lumber {Thickness}x{Width} L={L}",
+      "build": {
+        "role": "profile",
+        "kind": "timber",
+        "material": {
+          "finish": "dimensioned",
+          "grade": ""
+        },
+        "length": {
+          "parameter": "L",
+          "min": 1,
+          "max": 6096,
+          "default": 2438.4,
+          "stock": [
+            1828.8,
+            2438.4,
+            3048,
+            3657.6,
+            4267.2,
+            4876.8,
+            6096
+          ]
+        },
+        "section": {
+          "width": "88.9 mm",
+          "height": "38.1 mm"
+        },
+        "nominal": {
+          "width": "101.6 mm",
+          "height": "50.8 mm"
+        },
+        "rows": {
+          "1x2": {
+            "section": {
+              "width": "38.1 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "50.8 mm",
+              "height": "25.4 mm"
+            }
+          },
+          "1x3": {
+            "section": {
+              "width": "63.5 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "76.2 mm",
+              "height": "25.4 mm"
+            }
+          },
+          "1x4": {
+            "section": {
+              "width": "88.9 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "101.6 mm",
+              "height": "25.4 mm"
+            }
+          },
+          "1x6": {
+            "section": {
+              "width": "139.7 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "152.4 mm",
+              "height": "25.4 mm"
+            }
+          },
+          "1x8": {
+            "section": {
+              "width": "184.15 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "203.2 mm",
+              "height": "25.4 mm"
+            }
+          },
+          "1x10": {
+            "section": {
+              "width": "234.95 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "254 mm",
+              "height": "25.4 mm"
+            }
+          },
+          "1x12": {
+            "section": {
+              "width": "285.75 mm",
+              "height": "19.05 mm"
+            },
+            "nominal": {
+              "width": "304.8 mm",
+              "height": "25.4 mm"
+            }
+          },
+          "2x2": {
+            "section": {
+              "width": "38.1 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "50.8 mm",
+              "height": "50.8 mm"
+            }
+          },
+          "2x3": {
+            "section": {
+              "width": "63.5 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "76.2 mm",
+              "height": "50.8 mm"
+            }
+          },
+          "2x4": {
+            "section": {
+              "width": "88.9 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "101.6 mm",
+              "height": "50.8 mm"
+            }
+          },
+          "2x6": {
+            "section": {
+              "width": "139.7 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "152.4 mm",
+              "height": "50.8 mm"
+            }
+          },
+          "2x8": {
+            "section": {
+              "width": "184.15 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "203.2 mm",
+              "height": "50.8 mm"
+            }
+          },
+          "2x10": {
+            "section": {
+              "width": "234.95 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "254 mm",
+              "height": "50.8 mm"
+            }
+          },
+          "2x12": {
+            "section": {
+              "width": "285.75 mm",
+              "height": "38.1 mm"
+            },
+            "nominal": {
+              "width": "304.8 mm",
+              "height": "50.8 mm"
+            }
+          },
+          "4x4": {
+            "section": {
+              "width": "88.9 mm",
+              "height": "88.9 mm"
+            },
+            "nominal": {
+              "width": "101.6 mm",
+              "height": "101.6 mm"
+            }
+          },
+          "4x6": {
+            "section": {
+              "width": "139.7 mm",
+              "height": "88.9 mm"
+            },
+            "nominal": {
+              "width": "152.4 mm",
+              "height": "101.6 mm"
+            }
+          },
+          "4x8": {
+            "section": {
+              "width": "184.15 mm",
+              "height": "88.9 mm"
+            },
+            "nominal": {
+              "width": "203.2 mm",
+              "height": "101.6 mm"
+            }
+          },
+          "6x6": {
+            "section": {
+              "width": "139.7 mm",
+              "height": "139.7 mm"
+            },
+            "nominal": {
+              "width": "152.4 mm",
+              "height": "152.4 mm"
+            }
+          }
+        },
+        "frames": [
+          {
+            "name": "end_a",
+            "kind": "end"
+          },
+          {
+            "name": "end_b",
+            "kind": "end"
+          },
+          {
+            "name": "face_xp",
+            "kind": "face"
+          },
+          {
+            "name": "face_xn",
+            "kind": "face"
+          },
+          {
+            "name": "face_yp",
+            "kind": "face"
+          },
+          {
+            "name": "face_yn",
+            "kind": "face"
+          }
+        ]
+      }
     }
   ]
 }
