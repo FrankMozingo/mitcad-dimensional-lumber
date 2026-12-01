@@ -1,0 +1,36 @@
+{
+  "format": "mitcad-library",
+  "version": 1,
+  "id": "us-dimensional-lumber",
+  "name": "US Dimensional Lumber",
+  "description": "US nominal lumber with actual dressed dimensions; editable cut lengths.",
+  "library_version": "1.0.0",
+  "license": "MIT",
+  "units": "mm",
+  "categories": [
+    {
+      "id": "lumber",
+      "name": "Wood/US Dimensional Lumber"
+    }
+  ],
+  "components": [
+    {
+      "id": "us-dimensional-lumber",
+      "path": "lumber/us-dimensional-lumber.mitcad",
+      "category": "lumber",
+      "name": "US Dimensional Lumber",
+      "description": "1x boards, 2x framing, 4x posts and 6x6; nominal sizes, actual dressed geometry.",
+      "keywords": [
+        "US",
+        "lumber",
+        "stud",
+        "joist",
+        "board",
+        "post",
+        "2x4"
+      ],
+      "license": "MIT",
+      "designation": "Lumber {Thickness}x{Width} L={L}"
+    }
+  ]
+}
