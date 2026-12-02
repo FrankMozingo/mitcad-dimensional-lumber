@@ -16,3 +16,6 @@ Added BUILD profile/timber metadata, actual and nominal sections for all 18 conf
 
 ## 2026-12-02 — Sheet goods and labeled previews
 Frank requested MDF and plywood in 3/4, 1/2 and 1/8 inch, hardboard in 1/4 and 1/8 inch, and nonblank size previews for the library. Added three native parametric sheet designs with eight configurations, BUILD panel metadata and 4x8-foot stock. Added 26 labeled PNG previews with per-row mappings, retaining the existing lumber ID. MitCAD 0.79.0 library validation passes (only existing unspecified lumber density warning). Inserted all eight configurations through installed CLI with W=600 and H=1200 mm; checked one solid and exact width, length and thickness for each. Desktop picker appearance not exercised.
+
+Published v1.2.0 to the existing GitHub library and fetched it successfully into MitCAD's installed library cache. Verified the 2X4 preview is readable. Working tree clean after publication.
+
