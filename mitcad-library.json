@@ -3,14 +3,18 @@
   "version": 1,
   "id": "us-dimensional-lumber",
   "name": "US Dimensional Lumber",
-  "description": "US nominal lumber with actual dressed dimensions; editable cut lengths.",
-  "library_version": "1.1.0",
+  "description": "US dimensional lumber and MDF, plywood and hardboard sheets with editable cut sizes.",
+  "library_version": "1.2.0",
   "license": "MIT",
   "units": "mm",
   "categories": [
     {
       "id": "lumber",
       "name": "Wood/US Dimensional Lumber"
+    },
+    {
+      "id": "sheets",
+      "name": "Wood/US Sheet Goods"
     }
   ],
   "components": [
@@ -266,6 +270,167 @@
           },
           {
             "name": "face_yn",
+            "kind": "face"
+          }
+        ]
+      },
+      "preview": "previews/lumber-2x4.png",
+      "row_previews": {
+        "1x2": "previews/lumber-1x2.png",
+        "1x3": "previews/lumber-1x3.png",
+        "1x4": "previews/lumber-1x4.png",
+        "1x6": "previews/lumber-1x6.png",
+        "1x8": "previews/lumber-1x8.png",
+        "1x10": "previews/lumber-1x10.png",
+        "1x12": "previews/lumber-1x12.png",
+        "2x2": "previews/lumber-2x2.png",
+        "2x3": "previews/lumber-2x3.png",
+        "2x4": "previews/lumber-2x4.png",
+        "2x6": "previews/lumber-2x6.png",
+        "2x8": "previews/lumber-2x8.png",
+        "2x10": "previews/lumber-2x10.png",
+        "2x12": "previews/lumber-2x12.png",
+        "4x4": "previews/lumber-4x4.png",
+        "4x6": "previews/lumber-4x6.png",
+        "4x8": "previews/lumber-4x8.png",
+        "6x6": "previews/lumber-6x6.png"
+      }
+    },
+    {
+      "id": "us-mdf",
+      "path": "sheets/mdf.mitcad",
+      "category": "sheets",
+      "name": "MDF US sheets",
+      "description": "Nominal inch thicknesses; 48 x 96 inch stock; editable W and H. Verify actual thickness.",
+      "keywords": [
+        "mdf",
+        "sheet",
+        "panel",
+        "4x8",
+        "US"
+      ],
+      "license": "MIT",
+      "designation": "MDF {Thickness} in, {W} x {H}",
+      "preview": "previews/mdf-3-4.png",
+      "row_previews": {
+        "3/4": "previews/mdf-3-4.png",
+        "1/2": "previews/mdf-1-2.png",
+        "1/8": "previews/mdf-1-8.png"
+      },
+      "build": {
+        "role": "panel",
+        "material": {
+          "product": "mdf",
+          "grade": ""
+        },
+        "panel": {
+          "mount": "face",
+          "thickness": "T",
+          "width": "W",
+          "height": "H",
+          "stock": [
+            [
+              1219.2,
+              2438.4
+            ]
+          ]
+        },
+        "frames": [
+          {
+            "name": "face",
+            "kind": "face"
+          }
+        ]
+      }
+    },
+    {
+      "id": "us-plywood",
+      "path": "sheets/plywood.mitcad",
+      "category": "sheets",
+      "name": "Plywood US sheets",
+      "description": "Nominal inch thicknesses; 48 x 96 inch stock; editable W and H. Verify actual thickness.",
+      "keywords": [
+        "plywood",
+        "sheet",
+        "panel",
+        "4x8",
+        "US"
+      ],
+      "license": "MIT",
+      "designation": "Plywood {Thickness} in, {W} x {H}",
+      "preview": "previews/plywood-3-4.png",
+      "row_previews": {
+        "3/4": "previews/plywood-3-4.png",
+        "1/2": "previews/plywood-1-2.png",
+        "1/8": "previews/plywood-1-8.png"
+      },
+      "build": {
+        "role": "panel",
+        "material": {
+          "product": "plywood",
+          "grade": ""
+        },
+        "panel": {
+          "mount": "face",
+          "thickness": "T",
+          "width": "W",
+          "height": "H",
+          "stock": [
+            [
+              1219.2,
+              2438.4
+            ]
+          ]
+        },
+        "frames": [
+          {
+            "name": "face",
+            "kind": "face"
+          }
+        ]
+      }
+    },
+    {
+      "id": "us-hardboard",
+      "path": "sheets/hardboard.mitcad",
+      "category": "sheets",
+      "name": "Hardboard US sheets",
+      "description": "Nominal inch thicknesses; 48 x 96 inch stock; editable W and H. Verify actual thickness.",
+      "keywords": [
+        "hardboard",
+        "sheet",
+        "panel",
+        "4x8",
+        "US"
+      ],
+      "license": "MIT",
+      "designation": "Hardboard {Thickness} in, {W} x {H}",
+      "preview": "previews/hardboard-1-4.png",
+      "row_previews": {
+        "1/4": "previews/hardboard-1-4.png",
+        "1/8": "previews/hardboard-1-8.png"
+      },
+      "build": {
+        "role": "panel",
+        "material": {
+          "product": "hardboard",
+          "grade": ""
+        },
+        "panel": {
+          "mount": "face",
+          "thickness": "T",
+          "width": "W",
+          "height": "H",
+          "stock": [
+            [
+              1219.2,
+              2438.4
+            ]
+          ]
+        },
+        "frames": [
+          {
+            "name": "face",
             "kind": "face"
           }
         ]

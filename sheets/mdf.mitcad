@@ -1,0 +1,136 @@
+{
+  "format": "mitcad",
+  "version": 2,
+  "units": {
+    "length": "mm",
+    "angle": "deg"
+  },
+  "parameters": [
+    {
+      "name": "W",
+      "expression": "1219.2 mm",
+      "unit": "mm",
+      "value": 1219.2,
+      "comment": "Cut width; default 48 inches"
+    },
+    {
+      "name": "H",
+      "expression": "2438.4 mm",
+      "unit": "mm",
+      "value": 2438.4,
+      "comment": "Cut length; default 96 inches"
+    },
+    {
+      "name": "T",
+      "expression": "19.05 mm",
+      "unit": "mm",
+      "value": 19.05,
+      "comment": "Nominal thickness; verify purchased sheet"
+    },
+    {
+      "name": "Thickness",
+      "expression": "'3/4'",
+      "unit": "Text",
+      "value": 0,
+      "comment": "Nominal thickness in inches"
+    }
+  ],
+  "features": [
+    {
+      "uid": "F1",
+      "name": "MDF sheet",
+      "type": "box",
+      "plane": "xy",
+      "corner": [
+        0,
+        0
+      ],
+      "length": "W",
+      "width": "H",
+      "height": "T",
+      "operation": "new_body"
+    },
+    {
+      "uid": "F2",
+      "name": "mount:face",
+      "type": "joint_origin",
+      "geometry": {
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "origin": [
+          0,
+          0,
+          0
+        ],
+        "x_axis": [
+          1,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "bodies": [
+    {
+      "uid": "F1.b0",
+      "name": "MDF sheet",
+      "appearance": "mdf"
+    }
+  ],
+  "appearances": [
+    {
+      "id": "mdf",
+      "name": "MDF",
+      "base_color": [
+        0.65,
+        0.49,
+        0.31
+      ],
+      "metalness": 0,
+      "roughness": 0.7,
+      "opacity": 1
+    }
+  ],
+  "configurations": {
+    "options": [
+      "Thickness",
+      "W",
+      "H"
+    ],
+    "closed": true,
+    "open": [
+      "W",
+      "H"
+    ],
+    "parameters": [
+      "T"
+    ],
+    "default": "3/4",
+    "rows": [
+      {
+        "name": "3/4",
+        "values": {
+          "T": "19.05 mm",
+          "Thickness": "'3/4'"
+        }
+      },
+      {
+        "name": "1/2",
+        "values": {
+          "T": "12.7 mm",
+          "Thickness": "'1/2'"
+        }
+      },
+      {
+        "name": "1/8",
+        "values": {
+          "T": "3.175 mm",
+          "Thickness": "'1/8'"
+        }
+      }
+    ]
+  }
+}

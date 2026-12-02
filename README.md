@@ -16,3 +16,6 @@ For the library browser, the extracted folder must be a Git repository: run `git
 The ZIP is the portable package; no external textures or model links are needed. MIT licensed, including the adapted Mitcad contributors timber sketch, mounts and embedded textures. Source: https://github.com/mitcad/parts (sawn-timber/timber-sawn.mitcad).
 
 
+
+## Sheet goods and previews (v1.2.0)
+MDF and plywood: 3/4, 1/2 and 1/8 inch. Hardboard: 1/4 and 1/8 inch. Each material has its own native design under sheets/ and appears in BUILD > Panel. Stock is 48 x 96 inches (1219.2 x 2438.4 mm); W and H are editable cut dimensions. Thicknesses are nominal exact inch conversions, not a guarantee of purchased thickness. No grade, plywood species or density is assigned. Select a thickness configuration before placement. Every lumber size and sheet thickness has a labeled PNG preview; the original lumber component ID and configurations remain compatible.
